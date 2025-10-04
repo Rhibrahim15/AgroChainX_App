@@ -1,0 +1,57 @@
+name: agrochainx_app
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # The following localization-related dependencies are removed or commented out:
+  # flutter_localizations:
+  #   sdk: flutter
+  cupertino_icons: ^1.0.2
+#cupertino_icons: ^1.0.2
+  image_picker: ^1.1.2
+  qr_flutter: ^4.1.0
+  fl_chart: ^0.65.0
+  # intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: "^0.13.1"
+
+flutter:
+  # The 'generate: true' line is changed to 'false' or removed for no localization:
+  generate: false 
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - assets/icons/
+    # No localization asset folders needed, so 'assets/lang/' is removed if it existed.
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+  adaptive_icon_background: "#0D1117"
+  adaptive_icon_foreground: "assets/images/logo.png"
